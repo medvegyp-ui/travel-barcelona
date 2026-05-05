@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Barcelona Hidden Gems V2</title>
+
+<link rel="stylesheet" href="styles.css"/>
+
+<!-- Leaflet -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+</head>
+<body>
+
+<header>
+  <h1>Barcelona Hidden Gems</h1>
+
+  <div class="controls">
+    <input id="search" placeholder="Search gems..." />
+    <button id="randomBtn">🎲 Random</button>
+    <button id="modeBtn">🌙 Toggle</button>
+  </div>
+
+  <select id="filter">
+    <option value="all">All</option>
+    <option value="viewpoint">Viewpoints</option>
+    <option value="nature">Nature</option>
+    <option value="art">Street Art</option>
+    <option value="walk">Walks</option>
+  </select>
+</header>
+
+<main>
+  <section class="list" id="list"></section>
+
+  <section class="map">
+    <div id="map"></div>
+  </section>
+
+  <section class="details" id="details"></section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
